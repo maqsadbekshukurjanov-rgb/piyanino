@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+.container{
+    background-color: #998235;
+    height: 100vh;
+    position: relative;
+}
+
+.big_card{
+    width: 400px;
+    height: 200px;
+    background-color: #191919;
+    position: absolute;
+    top: 150px;
+    left: 300px;
+    border-radius: 30px;
+}
+
+.card{
+    background-color: #FFFFFF;
+    width: 50px;
+    height: 200px;
+    position: absolute;
+    left: 10px;
+    border-radius: 20px;
+}
+.card_two{
+    background-color: #FFFFFF;
+    width: 50px;
+    height: 200px;
+    position: absolute;
+    left: 65px;
+    border-radius: 20px;
+}
+
+.card_three{
+    background-color: #FFFFFF;
+    width: 50px;
+    height: 200px;
+    position: absolute;
+    left: 120px;
+    border-radius: 20px;
+}
+
+.card_five{
+    background-color: #FFFFFF;
+    width: 50px;
+    height: 200px;
+    position: absolute;
+    left: 176px;
+    border-radius: 20px;
+}
+
+.card_six{
+     background-color: #FFFFFF;
+    width: 50px;
+    height: 200px;
+    position: absolute;
+    left: 230px;
+    border-radius: 20px;
+}
+
+.card_seven{
+    background-color: #FFFFFF;
+    width: 50px;
+    height: 200px;
+    position: absolute;
+    left: 287px;
+    border-radius: 20px;
+}
+
+.card_eight{
+    background-color: #FFFFFF;
+    width: 50px;
+    height: 200px;
+    position: absolute;
+    left: 345px;
+    border-radius: 23px;
+}
+
+.card_nine{
+    background-color: #191919;
+    width: 30px;
+    height: 100px;
+    position: absolute;
+    left: 50px;
+}
+
+.card_ten{
+    background-color: #191919;
+    width: 30px;
+    height: 100px;
+    position: absolute;
+    left: 100px;
+}
+
+.card_eleven{
+    background-color: #191919;
+    width: 30px;
+    height: 100px;
+    position: absolute;
+    left: 155px;
+}
+
+.card_tvelve{
+    background-color: #191919;
+    width: 30px;
+    height: 100px;
+    position: absolute;
+    left: 215px;
+}
+
+.card_tenthree{
+    background-color: #191919;
+    width: 30px;
+    height: 100px;
+    position: absolute;
+    left: 265px;
+}
+
+.card_tventefour{
+    background-color: #191919;
+    width: 30px;
+    height: 100px;
+    position: absolute;
+    left: 320px;
+}
